@@ -1,0 +1,191 @@
+/*======================================
+    Roots, Leaves & Lore
+    Style Sheet
+======================================*/
+
+/* Body */
+
+body{
+    background-color:#FAF8F5;
+    color:#2C2C2C;
+    font-family:Georgia, "Times New Roman", serif;
+    line-height:1.6;
+    margin:0;
+}
+
+/* Header */
+
+header{
+    background-color:#4A6B82;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+/* Main Heading */
+
+h1{
+    font-size:2.5em;
+    margin-bottom:5px;
+}
+
+/* Section Headings */
+
+h2{
+    color:#4A6B82;
+    border-bottom:2px solid #557A61;
+    padding-bottom:5px;
+}
+
+/* Smaller Headings */
+
+h3{
+    color:#557A61;
+}
+
+/* Navigation List */
+
+nav ul{
+    list-style:none;
+    padding:0;
+}
+
+/* Navigation Links */
+
+nav li{
+    display:inline-block;
+    margin:10px;
+}
+
+/* Hypertext Links */
+
+a:link{
+    color:white;
+    text-decoration:none;
+}
+
+a:visited{
+    color:#D8E3EA;
+}
+
+a:hover{
+    color:#FFE9A8;
+    text-decoration:underline;
+}
+
+a:active{
+    color:#FFF;
+}
+
+/* Sections */
+
+section{
+    background:white;
+    margin:25px;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 0 10px lightgray;
+}
+
+/* Paragraphs */
+
+p{
+    font-size:1.05em;
+}
+
+/* Lists */
+
+ul,ol{
+    padding-left:30px;
+}
+
+/* Images */
+
+img{
+    border:4px solid #557A61;
+    border-radius:10px;
+}
+
+/* Forms */
+
+fieldset{
+    border:2px solid #557A61;
+    margin-bottom:20px;
+    padding:20px;
+}
+
+legend{
+    font-weight:bold;
+    color:#4A6B82;
+}
+
+/* Form Controls */
+
+input,
+select,
+textarea{
+
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    margin-bottom:15px;
+    border:1px solid gray;
+    border-radius:5px;
+
+}
+
+/* Buttons */
+
+input[type=submit],
+input[type=reset]{
+
+    width:auto;
+    background:#557A61;
+    color:white;
+    border:none;
+    cursor:pointer;
+    padding:12px 20px;
+
+}
+
+input[type=submit]:hover,
+input[type=reset]:hover{
+
+    background:#4A6B82;
+
+}
+
+/* Occupation Cards */
+
+.occupation-card{
+
+    background:#FFFDF7;
+    border:2px solid #557A61;
+    border-radius:10px;
+    text-align:center;
+    padding:20px;
+
+}
+
+/* Footer */
+
+footer{
+
+    background:#4A6B82;
+    color:white;
+    text-align:center;
+    padding:15px;
+	
+	/* Images */
+
+.hero-image{
+
+    border:4px solid #557A61;
+
+    border-radius:10px;
+
+    box-shadow:3px 3px 8px gray;
+
+}
+
+}

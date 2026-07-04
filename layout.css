@@ -1,0 +1,86 @@
+/*======================================
+    Roots, Leaves & Lore
+    Layout Sheet
+======================================*/
+
+/* Main Page Width */
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* Float Image */
+
+.hero-image {
+    float: right;
+    width: 275px;
+    margin-left: 20px;
+    margin-bottom: 15px;
+}
+
+/* Clear Float */
+
+.clear {
+    clear: both;
+}
+
+/* Occupation Grid */
+
+.occupation-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* Overflow Example */
+
+.overflow-box {
+    height: 175px;
+    overflow: auto;
+}
+
+/* Flexbox Navigation */
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+/* Relative Position Example */
+
+.badge {
+    position: relative;
+    left: 10px;
+}
+
+/* Absolute Position Example */
+
+.warning {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+}
+
+/* Responsive Layout */
+
+@media screen and (max-width: 768px) {
+
+    nav ul {
+        flex-direction: column;
+    }
+
+    .hero-image {
+        float: none;
+        display: block;
+        width: 250px;
+        margin: 20px auto;
+    }
+
+    .occupation-grid {
+        grid-template-columns: 1fr;
+    }
+
+}

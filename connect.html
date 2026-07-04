@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+	<!-- Metadata -->
+	<meta charset="UTF-8">
+	
+	<meta name="viewport"
+		content="width=device-width, initial-scale=1.0">
+		
+	<meta name="description"
+		content="Share your genealogy experiences, ask questions, and connect with other beginner family historians.">
+	
+	<!-- Page Title -->
+    <title>Roots, Leaves & Lore | Journey Connect</title>
+	
+	<!-- Link to CSS Files -->
+	<link rel="stylesheet" href="style.css">
+	<link rel="stylesheet" href="layout.css">
+	
+</head>
+
+<body>
+
+	<!-- Header -->
+	<header>
+	
+		<h1>Roots, Leaves & Lore</h1>
+		
+		<!-- Navigation List with Hypertext Links -->
+		<nav>
+			<ul>
+				<li><a href="index.html">Home</a></li>
+				<li><a href="records.html">Deciphering the Past</a></li>
+				<li><a href="connect.html">Journey Connect</a></li>
+			</ul>
+		</nav>
+		
+	</header>
+<!-- Main Content -->
+<main>
+
+    <!-- Welcome Section -->
+    <section>
+
+        <h2>Journey Connect</h2>
+
+        <p>
+            Genealogy can sometimes feel overwhelming, especially when you hit
+            a dead end in your family tree. This page is a place to share your
+            experiences, ask questions, and connect with other beginning
+            family historians.
+        </p>
+
+    </section>
+
+    <!-- Common Beginner Roadblocks -->
+    <section>
+
+        <h2>Common Beginner Roadblocks</h2>
+
+        <ul>
+            <li>Missing records</li>
+            <li>Unknown maiden names</li>
+            <li>Multiple people with the same name</li>
+            <li>Handwriting that is difficult to read</li>
+            <li>Family stories that conflict with historical records</li>
+            <li>Estimated birth years instead of exact dates</li>
+        </ul>
+
+    </section>
+
+    <!-- Share Your Story Form -->
+    <section>
+
+        <h2>Share Your Story</h2>
+
+        <p>
+            Whether you're just getting started or have been researching for
+            years, I'd love to hear about your genealogy journey.
+        </p>
+
+        <form>
+
+            <fieldset>
+
+                <legend>Your Information</legend>
+
+                <p>
+                    <label for="name">Name:</label><br>
+                    <input type="text" id="name" name="name">
+                </p>
+
+                <p>
+                    <label for="email">Email:</label><br>
+                    <input type="email" id="email" name="email">
+                </p>
+
+                <p>
+                    <label for="website">Favorite Genealogy Website (Optional):</label><br>
+                    <input type="url" id="website" name="website">
+                </p>
+
+            </fieldset>
+
+            <fieldset>
+
+                <legend>Your Genealogy Journey</legend>
+
+                <p>
+                    <label for="date">
+                        Birth date of the oldest ancestor you've documented:
+                    </label><br>
+                    <input type="date" id="date" name="date">
+                </p>
+
+                <p>
+                    <label for="generations">
+                        How many generations have you researched?
+                    </label><br>
+                    <input type="number"
+                           id="generations"
+                           name="generations"
+                           min="1"
+                           max="20">
+                </p>
+
+                <p>
+                    Rate your confidence using old records:
+                </p>
+
+                <input type="range"
+                       id="confidence"
+                       name="confidence"
+                       min="1"
+                       max="10">
+
+                <p>Have you taken a DNA test?</p>
+
+                <input type="radio"
+                       id="tested"
+                       name="dna"
+                       value="tested">
+
+                <label for="tested">Yes</label><br>
+
+                <input type="radio"
+                       id="waiting"
+                       name="dna"
+                       value="waiting">
+
+                <label for="waiting">Waiting for Results</label><br>
+
+                <input type="radio"
+                       id="thinking"
+                       name="dna"
+                       value="thinking">
+
+                <label for="thinking">Still Thinking About It</label>
+
+                <p>
+                    Which occupations have you discovered?
+                </p>
+
+                <input type="checkbox"
+                       id="farmer"
+                       name="occupation"
+                       value="farmer">
+
+                <label for="farmer">Farmer</label><br>
+
+                <input type="checkbox"
+                       id="blacksmith"
+                       name="occupation"
+                       value="blacksmith">
+
+                <label for="blacksmith">Blacksmith</label><br>
+
+                <input type="checkbox"
+                       id="weaver"
+                       name="occupation"
+                       value="weaver">
+
+                <label for="weaver">Weaver</label><br>
+
+                <input type="checkbox"
+                       id="cooper"
+                       name="occupation"
+                       value="cooper">
+
+                <label for="cooper">Cooper</label>
+
+                <p>
+                    <label for="status">DNA Testing Status:</label><br>
+
+                    <select id="status" name="status">
+
+                        <option>Tested</option>
+                        <option>Waiting for Results</option>
+                        <option>Thinking About Testing</option>
+                        <option>Not Interested</option>
+
+                    </select>
+
+                </p>
+
+                <p>
+                    <label for="story">
+                        Tell your favorite family story or ask a question:
+                    </label><br>
+
+                    <textarea id="story"
+                              name="story"
+                              rows="6"
+                              cols="50"></textarea>
+                </p>
+
+            </fieldset>
+
+            <p>
+
+                <input type="submit" value="Submit Story">
+
+                <input type="reset" value="Clear Form">
+
+            </p>
+
+        </form>
+
+    </section>
+
+    <!-- Family Lore -->
+    <section>
+
+        <h2>Fun Family Lore</h2>
+
+        <p>
+            Every family has stories that are passed from one generation to the
+            next. Some turn out to be completely true, while others change a
+            little each time they are told. Sometimes genealogy research proves
+            the stories right, and sometimes it uncovers an even more
+            interesting truth.
+        </p>
+
+    </section>
+
+</main>
+
+<!-- Footer -->
+<footer>
+
+	<p>&copy; 2026 Roots, Leaves & Lore</p>
+	
+	</footer>
+	
+</body>
+</html>
